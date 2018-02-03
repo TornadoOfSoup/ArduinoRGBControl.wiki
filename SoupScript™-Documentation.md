@@ -1,4 +1,3 @@
-# SoupScript™ Documentation
 
 SoupScript™ is a small programming language used for this Arduino-based RGB LED.
 The following are all usable from within the makeshift IDE packaged with the program.
