@@ -5,4 +5,4 @@
 
 ***
 **Examples**
-* SOAD - Bounce
+* [SOAD - Bounce](https://github.com/TornadoOfSoup/ArduinoRGBControl/wiki/SOAD----Bounce)
