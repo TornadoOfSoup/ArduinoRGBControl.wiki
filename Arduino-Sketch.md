@@ -3,24 +3,39 @@ This probably isn't where this should go, but:
     int redPin = 11;
     int greenPin = 10;
     int bluePin = 9;
+    
+    int led2 = 2;
+    int led3 = 3;
+    int led1 = 4;
 
     void setup() {
       pinMode(redPin, OUTPUT);
       pinMode(greenPin, OUTPUT);
       pinMode(bluePin, OUTPUT);
-
+    
+      pinMode(led1, OUTPUT);
+      pinMode(led2, OUTPUT);
+      pinMode(led3, OUTPUT);
+    
       Serial.begin(9600);
       Serial.setTimeout(50);
     }
 
     void loop() {
-      digitalWrite(laserPin, HIGH);
       String text = Serial.readString();
       if (text.length() > 0) {
+        if (text.startsWith("bg")) {
+          if (text.equals("bg on")) {
+            bgLightsOn();
+          } else {
+            bgLightsOff();
+          }
+        } else {
         int red = text.substring(0,3).toInt();
         int green = text.substring(4,7).toInt();
         int blue = text.substring(8,11).toInt();
         setColor(red, green, blue);
+        }
       }
     }
 
@@ -32,6 +47,20 @@ This probably isn't where this should go, but:
         blue = 255 - blue;
       #endif
       analogWrite(redPin, red);
-      analog`Write(greenPin, green);
+      analogWrite(greenPin, green);
       analogWrite(bluePin, blue);  
+    }
+
+    void bgLightsOn()
+    {
+      digitalWrite(led1, HIGH);
+      digitalWrite(led2, HIGH);
+      digitalWrite(led3, HIGH);
+    }
+
+    void bgLightsOff()
+    {
+      digitalWrite(led1, LOW);
+      digitalWrite(led2, LOW);
+      digitalWrite(led3, LOW);
     }
