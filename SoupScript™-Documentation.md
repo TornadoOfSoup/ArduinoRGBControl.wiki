@@ -44,5 +44,8 @@ Note that some commands that require fast color changes, such as strobe, will no
   `[totalTime]` takes an integer representing the total amount of time for which the color will breathe until evaluating the next command.  
   Example: `breathe 0xAA0000 0x000000 800 5000`
 
-
+### `bg [on/off]`
+  `[on/off]` set to `on` to turn it on, set to `off` to turn it off.
+  Example: `bg on`
+  Note: Technically, anything other than "on" will turn it off, but use "off" for clarity.
  
