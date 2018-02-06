@@ -17,7 +17,7 @@ This probably isn't where this should go, but:
       pinMode(led2, OUTPUT);
       pinMode(led3, OUTPUT);
     
-      Serial.begin(9600);
+      Serial.begin(115200);
       Serial.setTimeout(50);
     }
 
