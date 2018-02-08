@@ -1,6 +1,6 @@
 This probably isn't where this should go, but:
 
-      int redPin = 11;
+    int redPin = 11;
     int greenPin = 10;
     int bluePin = 9;
   
