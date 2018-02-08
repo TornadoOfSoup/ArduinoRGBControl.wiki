@@ -1,8 +1,8 @@
 This probably isn't where this should go, but:
 
-    int redPin = 11;
-    int greenPin = 10;
-    int bluePin = 9;
+    int redPin = 13;
+    int greenPin = 12;
+    int bluePin = 8;
   
     int led2 = 3;
     int led3 = 5;
